@@ -1,0 +1,59 @@
+@use './variables' as *;
+@use './buttons' as *;
+
+.news{
+    .cards{
+        .posts{
+            display: flex;
+            flex-direction: row;
+            align-items: flex-end;
+            justify-content: space-between;
+            gap: 20px;
+            .news-list{
+                gap: 40px;
+                display: flex;
+                flex-direction: column;
+                .news-item {
+                    display: flex;
+                    gap: 40px;
+                    .news-content{
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: space-between;
+                        max-width: 470px;
+                        .info{
+                            span.news-date {
+                                color: $light-blue;
+                                font-size: 14px;
+                                font-weight: 500;
+                            }
+                            h3 a{
+                                color: $dark-blue;
+                                &:hover {
+                                    color: $light-blue;
+                                }
+                            }
+                        }
+                        .btn-wrapper{
+                            width: 100%;
+                            max-width: 266px;
+                            @include btn-transparent;
+                            a.btn{
+                                color: $btn-bg; 
+                                font-size: 14px;
+                            }
+                        }
+                    }
+                }
+            }
+            .btn-wrapper.all-news {
+                width: 100%;
+                max-width: 388px;
+                 a.btn{
+                    @include btn-blue;                    
+                    max-width: 100%;
+                }
+            }
+        }
+    }
+}

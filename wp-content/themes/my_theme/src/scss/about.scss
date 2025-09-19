@@ -1,0 +1,78 @@
+@use './variables' as *;
+@use './buttons' as *;
+
+.info-block{
+    &.about{
+        .about-the-block {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            width: 100%;
+            .info-text {
+                width: 50%;
+            }
+            .title {
+                width: 50%;
+            }
+        }
+        .info-main {
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            margin: 64px 0 24px;
+            .block {
+                display: flex;
+                gap: 20px;
+                .info-text {
+                    width: 50%;
+                }
+                .image{
+                    width: 50%;
+                    img{
+                        width: 100%;
+                        border-radius: 2em;
+                        -webkit-border-radius: 2em;
+                        -moz-border-radius: 2em;
+                        -ms-border-radius: 2em;
+                        -o-border-radius: 2em;
+                    }
+                }
+            }
+            .info-text{
+                ul {
+                    list-style: none;
+                    position: relative;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 16px;
+                    padding-left: 34px;
+                    li::before {
+                        content: "";
+                        position: absolute;
+                        background-image: url("data:image/svg+xml;utf8,<svg width='18' height='14' viewBox='0 0 18 14' fill='none' xmlns='http://www.w3.org/2000/svg'><path d='M1 7H17M17 7L11 13M17 7L11 1' stroke='%23050E2C' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+                        left: 0;
+                        width: 16px;
+                        margin-top: 5px;
+                        height: 16px;
+                        background-size: contain;
+                        background-repeat: no-repeat;
+                    } 
+                }              
+            }
+        }
+        .show-more {
+
+            display: flex;
+            justify-content: flex-end;
+            .btn-wrapper{ 
+                max-width: 262px;
+                width: 100%; 
+                a.btn {
+                    @include btn-blue;
+                }
+            }
+            
+        }           
+    }
+
+}

@@ -1,0 +1,54 @@
+@use './variables' as *;
+@use './buttons' as *;
+
+
+.info-block{
+    &.banner{
+        padding: 16px 0 40px;
+        background-image: url(../images/banner-back.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        height: 100vh;
+        max-height: 660px;
+        .content{
+            max-width: 1204px;
+            height: 100%;
+            display: flex;
+            width: 100%;
+            margin: 0 auto;
+            height: 100vh;
+            max-height: 936px;
+            flex-direction: column;
+            justify-content: space-between;
+            max-height: 660px;
+            .info {
+                display: flex;
+                justify-content: space-between;
+                align-items: flex-end;
+                h1{
+                    font-family: 'Inter', sans-serif;
+                    font-weight: 500;
+                    font-size: 40px;
+                    line-height: 42px;
+                    letter-spacing: -0.04em;
+                    color: $white-color-font;
+                    max-width: 40%;
+                    margin: 0;
+                }
+                .btn-wrapper{
+                    max-width: 286px;
+                    width: 100%;
+                    @include btn-transparent;
+                    a.btn{
+                        &,&:hover{
+                            border: 0;
+                        }
+                    }
+                }
+            }            
+        }
+     
+
+    }   
+
+}

@@ -1,0 +1,24 @@
+@use './variables' as *;
+@use './buttons' as *;
+
+.conducted-research{
+    .cards{
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: 20px;
+        .btn-wrapper{
+            width: 100%;
+            max-width: 286px;
+            a.btn{
+                @include btn-blue;
+            }
+        }
+        
+        .info {
+            max-width: 592px;
+            width: 100%;
+            height: 40px;
+        }
+    }
+}

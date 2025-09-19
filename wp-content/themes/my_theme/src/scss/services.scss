@@ -1,0 +1,23 @@
+@use './variables' as *;
+
+.services{
+    .cards{
+        display: flex;
+        justify-content: space-between;
+        .v {
+            width: fit-content;
+            position: relative;
+            .content{
+                position: absolute;
+                bottom: 0;
+                padding: 24px;
+                color: $white-color-font;
+                width: 100%;
+                box-sizing: border-box;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+        } 
+    } 
+}
